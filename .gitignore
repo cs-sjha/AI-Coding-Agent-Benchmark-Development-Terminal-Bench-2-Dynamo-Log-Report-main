@@ -1,0 +1,19 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# pytest cache
+.pytest_cache/
+
+# Generated report
+environment/report.json
+
+# Docker artifacts
+*.tar
+*.log
